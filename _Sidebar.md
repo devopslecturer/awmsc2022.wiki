@@ -8,7 +8,7 @@
 
 * [Logging into Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/3.-Logging-into-Wednesday's-Wicked-Adventures-Website)
 
-* [Booking rides in Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/https://github.com/devopslecturer/awmsc2022/wiki/4.-Booking-Rides-in-Wednesday's-Wicked-Adventures)
+* [Booking rides in Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/4.-Booking-Rides-in-Wednesday's-Wicked-Adventures)
 
 * [Payment Details](https://github.com/devopslecturer/awmsc2022/wiki/5.-Payment)
 
