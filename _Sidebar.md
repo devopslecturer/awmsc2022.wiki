@@ -12,11 +12,19 @@
 
 * Payment Details
 
-***Front-End Tools***
+***Front-End***
 
 * HTML Web Page creation
 
-**Back-End tools***
+***Back-End***
 
 * Setting up Database
 
+***CI/CD Tools***
+
+
+***QA and Testing***
+
+
+
+***Automated Documentation***
