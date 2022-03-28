@@ -1,4 +1,4 @@
-_***Wiki***_
+***Wiki***
 
 * [Home](https://github.com/devopslecturer/awmsc2022#readme)
 
