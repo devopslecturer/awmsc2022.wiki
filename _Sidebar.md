@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/devopslecturer/awmsc2022/wiki)
 
-__***Accessing Wicked Adventures website***__
+_***Accessing Wicked Adventures website***_
 
 * Registering to Wicked Adventures website
 
