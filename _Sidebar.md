@@ -1,6 +1,6 @@
 ***Wiki***
 
-* [Home](https://github.com/devopslecturer/awmsc2022#readme)
+* [Home](https://github.com/devopslecturer/awmsc2022/wiki)
 
 ***Front-End Tools***
 
