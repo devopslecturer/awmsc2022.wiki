@@ -14,7 +14,7 @@
 
 ***Front-End***
 
-* HTML Web Page creation
+* [HTML Web Page creation](https://github.com/devopslecturer/awmsc2022/wiki/6.-HTML-Web-Page-creation)
 
 ***Back-End***
 
