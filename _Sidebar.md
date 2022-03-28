@@ -1,16 +1,16 @@
 ***Wiki***
 
-* [Home](https://github.com/devopslecturer/awmsc2022/wiki)
+* [Home](1.-https://github.com/devopslecturer/awmsc2022/wiki)
 
 ***Accessing Wicked Adventures website***
 
-* [Registering to Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/Registering-to-Wicked-Adventures-website)
+* [Registering to Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/2.-Registering-to-Wicked-Adventures-website)
 
-* [Logging into Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/Logging-into-Wednesday's-Wicked-Adventures-Website)
+* [Logging into Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/3.-Logging-into-Wednesday's-Wicked-Adventures-Website)
 
-* [Booking rides in Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/Booking-Rides-in-our-Wednesday's-Wicked-Adventures-Website)
+* [Booking rides in Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/4.-Booking-Rides-in-our-Wednesday's-Wicked-Adventures-Website)
 
-* Payment Details
+* [Payment Details](https://github.com/devopslecturer/awmsc2022/wiki/5.-Payment)
 
 ***Front-End***
 
