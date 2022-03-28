@@ -1,5 +1,5 @@
 
-# [Our Home Page]
+# Our Home Page
 
 
 ### Wednesdays's Wicked Adventures is an online booking system for range of horror themed adventure park rides.
