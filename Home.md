@@ -1,5 +1,8 @@
-## Welcome to the Wednesdays Wicked Adventures!
 
-![image](https://user-images.githubusercontent.com/91317188/160470815-56321f9a-8064-40da-8628-a51d0b7a8634.png)
+# [Our Home Page]
 
-For details, click on the options.
+
+### Wednesdays's Wicked Adventures is an online booking system for range of horror themed adventure park rides.
+
+
+![image](https://user-images.githubusercontent.com/91317188/160471540-b3d39b76-2f34-4116-a3c3-8a408200bb6a.png)
