@@ -4,7 +4,7 @@
 
 ### **Tools used for development**
 
-## * Backend development
+## Backend development
 
 * Setting up Database
 
