@@ -2,9 +2,9 @@
 
 * [Home](https://github.com/devopslecturer/awmsc2022#readme)
 
-***Tools used for development***
+* Front-End Tools
 
-** [Backend development]
+* Back-End tools
 
-* [Setting up Database]
+* Setting up Database
 
