@@ -1,6 +1,6 @@
 ***Wiki***
 
-* [Home](1.-https://github.com/devopslecturer/awmsc2022/wiki)
+* [Home](https://github.com/devopslecturer/awmsc2022/wiki/1.-Our-Home-Page)
 
 ***Accessing Wicked Adventures website***
 
