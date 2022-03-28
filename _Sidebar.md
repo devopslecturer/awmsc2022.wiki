@@ -1,10 +1,10 @@
-*** Wiki ***
+**Wiki**
 
 * [Home](https://github.com/devopslecturer/awmsc2022#readme)
 
-*** Tools used for development ***
+**Tools used for development**
 
-** Backend development
+** [Backend development]
 
-* Setting up Database
+* [Setting up Database]
 
