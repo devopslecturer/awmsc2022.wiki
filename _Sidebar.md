@@ -4,7 +4,7 @@
 
 ***Accessing Wicked Adventures website***
 
-* [Registering to Wicked Adventures website]
+* [Registering to Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/Registering-to-Wicked-Adventures-website)
 
 * [Logging into Wicked Adventures website](https://github.com/devopslecturer/awmsc2022/wiki/Logging-into-Wednesday's-Wicked-Adventures-Website)
 
