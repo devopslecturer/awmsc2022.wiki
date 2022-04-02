@@ -18,7 +18,7 @@
 
 ***Back-End***
 
-* Setting up Database
+* [Setting up Database](https://github.com/devopslecturer/awmsc2022/wiki/7.-Setting-up-Database)
 
 ***CI/CD Tools***
 
