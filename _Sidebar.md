@@ -22,7 +22,7 @@
 
 ***CI/CD Tools***
 
-CI/CD using GitHub Actions
+* (CI/CD using GitHub Actions](https://github.com/devopslecturer/awmsc2022/wiki/8.-CI-CD-using-GitHub-Actions)
 
 ***QA and Testing***
 
