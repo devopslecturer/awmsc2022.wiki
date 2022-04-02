@@ -30,5 +30,5 @@
 
 ***Automated Documentation***
 
-* [Sphinx Tool for Autodocumentation](https://github.com/devopslecturer/awmsc2022/wiki/7.-Sphinx-Tool-for-Autodocumentation)
+* [Sphinx Tool for Autodocumentation](https://github.com/devopslecturer/awmsc2022/wiki/10.-Sphinx-Tool-for-Autodocumentation)
  
