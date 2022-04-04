@@ -28,7 +28,7 @@
 
 * [Unit Testing](https://github.com/devopslecturer/awmsc2022/wiki/9.-Unit-Testing)
 
-* [Pytest](https://github.com/devopslecturer/awmsc2022/wiki/Pytest)
+* [Pytest](https://github.com/devopslecturer/awmsc2022/wiki/10.-Pytest)
 
 ***Automated Documentation***
 
