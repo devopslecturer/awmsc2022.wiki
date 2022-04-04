@@ -28,6 +28,8 @@
 
 * [Unit Testing](https://github.com/devopslecturer/awmsc2022/wiki/9.-Unit-Testing)
 
+* [Pytest](https://github.com/devopslecturer/awmsc2022/wiki/Pytest)
+
 ***Automated Documentation***
 
 * [Sphinx Tool for Autodocumentation](https://github.com/devopslecturer/awmsc2022/wiki/10.-Sphinx-Tool-for-Autodocumentation)
