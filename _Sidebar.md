@@ -24,17 +24,17 @@
 
 ***CI/CD Tools***
 
-* [CI/CD using GitHub Actions](https://github.com/devopslecturer/awmsc2022/wiki/8.-CI-CD-using-GitHub-Actions)
+* [CI/CD using GitHub Actions](https://github.com/devopslecturer/awmsc2022/wiki/9.-CI-CD-using-GitHub-Actions)
 
-* [SonarCloud](https://github.com/devopslecturer/awmsc2022/wiki/9.-SonarCloud)
+* [SonarCloud](https://github.com/devopslecturer/awmsc2022/wiki/10.-SonarCloud)
 
-* [JMeter](https://github.com/devopslecturer/awmsc2022/wiki/10.-JMeter)
+* [JMeter](https://github.com/devopslecturer/awmsc2022/wiki/11.-JMeter)
 
 ***QA and Testing***
 
-* [Unit Testing](https://github.com/devopslecturer/awmsc2022/wiki/9.-Unit-Testing)
+* [Unit Testing](https://github.com/devopslecturer/awmsc2022/wiki/12.-Unit-Testing)
 
 ***Automated Documentation***
 
-* [Sphinx Tool for Autodocumentation](https://github.com/devopslecturer/awmsc2022/wiki/10.-Sphinx-Tool-for-Autodocumentation)
+* [Sphinx Tool for Autodocumentation](https://github.com/devopslecturer/awmsc2022/wiki/13.-Sphinx-Tool-for-Autodocumentation)
  
