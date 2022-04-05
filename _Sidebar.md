@@ -24,6 +24,10 @@
 
 * [CI/CD using GitHub Actions](https://github.com/devopslecturer/awmsc2022/wiki/8.-CI-CD-using-GitHub-Actions)
 
+* [SonarCloud](https://github.com/devopslecturer/awmsc2022/wiki/9.-SonarCloud)
+
+* [JMeter](https://github.com/devopslecturer/awmsc2022/wiki/10.-JMeter)
+
 ***QA and Testing***
 
 * [Unit Testing](https://github.com/devopslecturer/awmsc2022/wiki/9.-Unit-Testing)
