@@ -30,6 +30,7 @@ Jan 13
 3.varnit & shafeeq - Login service
 4. Snehal Sudhakar & snehal khairnar - Web page  creation
 
+
 Jan20
 1. Scrum master - snehal khairnar & product owner - Snehal Sudhakar
 2. Anup & Snehal Sudhakar - web page creation booking
@@ -73,6 +74,7 @@ Feb24
 3. Sreejith - Payment page
 4. Varnit & shafeeq - Testing
 5. Anup - Automated documentation
+
 
 From 7th March – 13th march
 Scrum master -Snehal Shirsath, Product owner - Muhammed Shafeeq
