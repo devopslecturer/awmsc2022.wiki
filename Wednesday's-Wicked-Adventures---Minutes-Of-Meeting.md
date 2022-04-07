@@ -1,7 +1,10 @@
-MOM
+***Minutes Of Meeting***
 
-Sprint1 - Dec 16 - Feb3
+**Sprint1**
 
+*Dec 16 - Feb3*
+
+Dec 16
 1. Team went through the required documents and checked the feasibility
 2. Selected scrum master  as Sreejith and product owner as Anup for the current sprint
 3. Discussion about each team member's knowledge in different areas related to the project
@@ -45,8 +48,9 @@ Feb3
 3. Snehal Sudhakar & snehal khairnar - UI integration
 4. Sreejith & shafeeq - integration testing of sprint1 deliverables
 
-Sprint 2 - Feb 7 - Feb 25
+**Sprint 2**
 
+*Feb 7 - Feb 25*
 
 Feb 10
 1. scrum master - Anup & product owner -snehal khairnar
