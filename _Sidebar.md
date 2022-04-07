@@ -16,6 +16,8 @@
 
 * [Minutes of Meeting](https://github.com/devopslecturer/awmsc2022/wiki/Wednesday's-Wicked-Adventures---Minutes-Of-Meeting)
 
+* [Tutorial Recordings]
+
 ***Front-End***
 
 * [HTML Web Page creation](https://github.com/devopslecturer/awmsc2022/wiki/6.-HTML-Web-Page-Creation)
