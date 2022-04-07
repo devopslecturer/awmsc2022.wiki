@@ -12,7 +12,7 @@
 
 * [Payment Details](https://github.com/devopslecturer/awmsc2022/wiki/5.-Payment)
 
-*** Collaborations***
+***Collaborations***
 
 * [Minutes of Meeting](https://github.com/devopslecturer/awmsc2022/wiki/Wednesday's-Wicked-Adventures---Minutes-Of-Meeting)
 
