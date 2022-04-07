@@ -34,21 +34,21 @@ Jan20
 
 Jan27
 1. Scrum master - sreejith & product owner - Muhammed
-2.Anup & Snehal kahariner - ride list page
+2.Anup & Snehal khairner - ride list page
 3. varnit & snehal s8udhakar - ride list page service
 4. Sreejith & shafeeq - a test case for ride list
 
 Feb3
 1. Scrum master - Snehal Sudhakar & product owner - Anup
 2. Anup & varnit - Database integration,deployment, git integration
-3.Snehal sudhakar & snehal khairner - UI integration
+3. Snehal Sudhakar & snehal khairnar - UI integration
 4. Sreejith & shafeeq - integration testing of sprint1 deliverables
 
 Sprint 2 - Feb 7 - Feb 25
 
 
 Feb 10
-1. scrum master - Anup & product owner -snehal khairner
+1. scrum master - Anup & product owner -snehal khairnar
 2. Anup & snehal Sudhakar - bug fixing
 3.Snehal & Varnit - Payment page
 4. Sreejith  - Testing
@@ -57,14 +57,14 @@ Feb 10
 Feb 17
 1. scrum master - snehal khairnar & product owner - Sreejith
 2. Snehalsridhar - Signup page
-3.snehal kahirner & Sreejith -Payment page
+3.snehal khairnar & Sreejith -Payment page
 4. Varnit - Database integration
 5 . shafeeq - Test case creation
 6. Anup - Login form validation
 
 Feb24
 1. scrum master - varnit & product owner - snehal shirsath
-2.snehal sridhar & snehal khairner -signup page
+2.snehal sridhar & snehal khairnar -signup page
 3. Sreejith - Payment page
 4. Varnit & shafeeq - Testing
 5. Anup - Automated documentation
@@ -108,7 +108,7 @@ Scrum master - Snehal Shirsath, Product owner - Sreejith JayasreePurushothaman
 
 From 3rd April – 8th April
 Scrum master - Anup Jacob, Product owner - Snehal Shirsath
-1.	Snehalk–  Updated .yml file for pytest and JMeter in the repository,Making the document for MOM and standup and working on a presentation
+1.	Snehalk–  Updated .yml file for pytest and JMeter in the repository, Making the document for MOM and standup, and working on a presentation
 2.	Varnit – Working on remaining UI changes and fixing issues found in the testing. 
 3.	Working on the presentation 
 4.	Shafeeq – Working on integration of SonarQube in GitHub actions, working on the presentation
