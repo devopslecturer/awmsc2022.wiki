@@ -75,7 +75,7 @@ Feb24
 4. Varnit & shafeeq - Testing
 5. Anup - Automated documentation
 
-
+Sprint 3
 From 7th March – 13th march
 Scrum master -Snehal Shirsath, Product owner - Muhammed Shafeeq
 1.	Snehalk–Payment page UI part (in progress)
@@ -94,6 +94,8 @@ Scrum master - Muhammed Shafeeq, Product owner - VarnitRohilla
 5.	SnehalS –Started working on CI/CD pipeline
 6.	Sreejith – The payment success page is done with testing, merged the changes in a feature branch
 
+
+Sprint 4 
 From 21st March -  27th March
 Scrum master - Snehal Khairnar, Product owner - Anup Jacob
 1.	Snehalk – CI pipeline tool integration pytest (in progress)
