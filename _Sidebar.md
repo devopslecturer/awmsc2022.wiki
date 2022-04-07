@@ -16,7 +16,7 @@
 
 * [Minutes of Meeting](https://github.com/devopslecturer/awmsc2022/wiki/Wednesday's-Wicked-Adventures---Minutes-Of-Meeting)
 
-* [CI/CD Tutorial](https://github.com/devopslecturer/awmsc2022/wiki/CI/CD-Tutorials)
+* [CI/CD Tutorial](https://github.com/devopslecturer/awmsc2022/wiki/CI-CD-Tutorial-Video)
 
 ***Front-End***
 
