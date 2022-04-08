@@ -1,1 +1,1 @@
-Created by Team 2 - Anup Jacob, Muhammed Shafeeq, Snehal Khairnar, Snehal Shirsath and Sreejith Jayasree Purushothaman.
+Created by Team 2 - Anup Jacob, Muhammed Shafeeq, Snehal Khairnar, Snehal Shirsath, Sreejith Jayasree Purushothaman and Varnit Rohilla.
